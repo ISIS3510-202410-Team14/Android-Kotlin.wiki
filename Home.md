@@ -5,5 +5,5 @@ Team 14
 * Santiago Andrés Vela Aguilera - s.vela@uniandes.edu.co
 
 1. Sprint 1
-   * 
+   * [MS1](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS1)
 
