@@ -22,3 +22,5 @@ Para este caso decidimos separar los problemas entre los miembros del grupo y se
 # Journey Maps
 
 # Brainstorming Process
+
+# Prototype
