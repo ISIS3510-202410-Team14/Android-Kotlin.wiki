@@ -1,4 +1,5 @@
 Team 14
+Subgrupo Kotlin:
 
 * Juan Pablo Lora Hernández - j.lora@uniandes.edu.co
 * Luis Ángel Angarita Coba - la.angarita@uniandes.edu.co 
@@ -6,4 +7,5 @@ Team 14
 
 1. Sprint 1
    * [MS1](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS1)
+   * [MS2](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS2)
 
