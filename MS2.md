@@ -11,3 +11,14 @@ Para este caso decidimos separar los problemas entre los miembros del grupo y se
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
 * Encuentros uniandes: Juan Camilo Gonzales y Santiago Vela
+
+1. Entrevista de Juan Pablo Lora:
+
+
+# Interviews Summary
+
+# Situations For each interview
+
+# Journey Maps
+
+# Brainstorming Process
