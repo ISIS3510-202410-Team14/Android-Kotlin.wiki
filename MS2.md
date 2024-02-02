@@ -12,7 +12,7 @@ For this case we decided to separate the problems between the group members and 
 * Campus Map: Luis Ángel Angarita
 * Uniandes Meetings: Juan Camilo Gonzales y Santiago Vela
 
-1. Juan Lora Interview
+
 
 
 # Interviews Summary
