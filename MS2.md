@@ -7,12 +7,12 @@
 # Interviews Structure
 Para este caso decidimos separar los problemas entre los miembros del grupo y se distribuyeron de la siguiente manera: 
 
-* Intercambio: Santiago Rodriguez y Juan Camilo Pacheco
+* Exchange Bliss: Santiago Rodriguez y Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
 * Campus Map: Luis Ángel Angarita
-* Encuentros uniandes: Juan Camilo Gonzales y Santiago Vela
+* Uniandes Meetings: Juan Camilo Gonzales y Santiago Vela
 
-1. Entrevista de Juan Pablo Lora:
+1. Juan Lora Interview
 
 
 # Interviews Summary
