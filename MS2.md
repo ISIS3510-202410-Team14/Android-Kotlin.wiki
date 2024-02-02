@@ -1,11 +1,11 @@
 # Problems Selected
 * Campus Interactive Map Application
 * University Marketplace/bartering app
-* Idea página de intercambio
-* Idea página de encuentros uniandes
+* Idea: Exchange Bliss
+* Idea: Uniandes Meetings
 
 # Interviews Structure
-Para este caso decidimos separar los problemas entre los miembros del grupo y se distribuyeron de la siguiente manera: 
+For this case we decided to separate the problems between the group members and they were distributed as follows:
 
 * Exchange Bliss: Santiago Rodriguez y Juan Camilo Pacheco
 * Marketplace: Juan Pablo Lora
