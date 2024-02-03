@@ -73,54 +73,6 @@ This is the team distribution for each problem.
 
 4. The interviewee faces challenges in searching for suitable places to eat or study, indicating an opportunity to provide updated and accessible information about these spaces on campus.
 
-
-
-
-* Encuentros app
-
-
-**Santiago Andres Vela**
-202026767
-
-Problem:
-The University of Los Andes has a large number of students, both undergraduate and graduate. The programs offered by the university are very diverse, making it very difficult for the university to establish relationships among all members of the community. Although it is known that the most commonly used institutional channel for communication is the institutional email, it lacks effectiveness because most of the time it does not contain relevant information for the entire community but only for a specific interested group. On the other hand, it is important to note that the lack of student dynamics and the absence of spaces for the community have led to their misuse nowadays. This is because the educational community lacks the tools to engage in encounters within the university for the use of institutional spaces, leading to students losing interest due to lack of support from their peers.
-
-
-Hypothesis:
-
-**1. Students at the University of Los Andes lack tools to explore and take advantage of the university campus.
-**2. Attendance at university activities does not meet expectations regarding capacity.
-**2. University students would like to have tools to interact with more members of the community.
-**3. The lack of clear communication from the university is due to having multiple transmission channels.
-
-### Interview
-
-* **Question 1:** Have you ever experienced wanting to try a new sport, perhaps being in your first semester at university, and not finding anyone to do it with?
-  * *The objective of this question is to understand the student's perception of this issue, trying to empathize with moments they may have experienced.*
-
-* **Question 2:** So, to confirm, do you feel that these kinds of situations (where you don't have anyone to do something with) are something that has happened to you often?
-  * *The reason for this question is to ascertain the student's thoughts and to determine if these situations have indeed occurred to them.*
-
-* **Question 3:** Do you believe that a tool should be implemented to prevent this from continuing to happen at the university?
-  * *This question is asked to understand the interviewee's belief, to determine if the problem can be solved or not.*
-
-* **Question 4:** Do you feel that the university lacks tools/spaces for students to get to know each other?
-  * *This question is asked to understand the student's perception of who is responsible for the issue.*
-
-* **Question 5:** Do you think the university needs to promote the use of its spaces more?
-  * *This question is asked to understand the student's perspective on the use of university spaces and their stance on the matter.*
-
-* **Question 6:** Would you like all information regarding university events and activities promoted by students to be centralized in one place?
-  * *Through this question, we indirectly propose a solution and would like to know the student's stance on it.*
-
-### Insights
-
-1. Students would like to have all university information such as events and activities centralized in one place.
-2. Despite the university creating spaces like CBUs for student interaction, this space is insufficient for building better relationships.
-3. The university needs to promote its different spaces more for the benefit of the entire uniandina community.
-4. Students would like to engage in more activities that allow them to meet new people.
-
-
 * University Marketplace/bartering app
 
 **Juan Pablo Lora interview structure:**
@@ -179,9 +131,40 @@ Hypothesis:
 
 * Exchange app
 
+**Santiago Rodriguez interview structure:**
+
 **Hypotheses**
 
-**Santiago Rodriguez interview structure:**
+1. The information exists, but it is presented in a rather tedious way to navigate, making the university search process challenging.
+
+2. It is not possible to see previous opinions or obtain information that only people who have participated in the exchange program know.
+
+**Questions**
+
+**1. How was the entire exchange process?**<br /> 
+**Purpose:** The purpose of this question is to open up the interview, break the ice a bit, and learn more about the structure of this exchange search. Additionally, it aims to understand the reasons behind the individual's decision to participate in an exchange and to inquire about their experience during this search process.
+
+**2. What things posed challenges for you or seemed straightforward?**<br />  
+**Purpose:** Previously, we inquired about the overall experience of the exchange process. The purpose of this question is to delve deeper into the specifics of the process and validate hypotheses related to the identified problem in which the search for an exchange becomes tedious.
+
+**3. Did the exchange program website provide the information you obtained from other sources to make this process easier?**<br /> 
+**Purpose:** The purpose of this question is to determine whether the exchange program website offers the valuable information often shared through word of mouth. This information may not be readily available in written form and might be inaccessible to some individuals.
+
+**4. Is academic information available on the website, albeit with difficulty, while information about the cultural aspect is lacking?**<br />
+**Purpose:** The purpose of this question is to validate an insight, indicating that in an exchange process, the determining factor is not only academic but also cultural. It addresses the observation that there is a lack of information regarding the cultural aspect on the website.
+
+**5. I understand that the university provides you with an Excel file containing information about individuals who have previously participated in exchanges. Were these useful?**<br /> 
+**Purpose:** This question aims to assess the effectiveness of the tools provided by the university to help individuals learn more about the exchange experience through the experiences of others.
+
+**Insights**
+
+1.A decisive factor is not only the academic information but also the cultural information of the country one is planning to visit.
+
+2.It is a challenging task to find individuals from the university who have previously attended the destination university, resulting in limited information about what it is like to live in that country.
+
+3.Often, the decision to participate in an exchange is made not with the amount of time one would expect but rather in a short period or very close to the deadline.
+
+4.Many useful tips about exchanges are known only to professors or individuals who have already participated in the exchange, and this information is not consolidated in one place. Additionally, sometimes the fact sheets are outdated.
 
 **Juan Camilo Pacheco interview structure:**
 
@@ -200,10 +183,58 @@ Hypothesis:
 **5. Did you use any resources provided by the university, such as testimonials from students who had already completed exchanges, to help you in your decision? How did it influence your choice?**<br />
 **Purpose:** Evaluate the usefulness and influence of specific resources provided by the university in the interviewee's decision-making process, as well as their effectiveness in providing relevant information and perspectives on the exchange experience.
 
+**Insights**
+1. Some students express enthusiasm and eagerness, reflecting positive engagement with the process. Conversely, others articulate frustration or uncertainty, revealing potential challenges or areas requiring improvement. This emotional spectrum provides essential context for tailoring support systems and resources, addressing the diverse needs and experiences of students embarking on the exchange journey.
+
+2. A lack of information about the culture and daily life abroad provided by the university
+
+3. Despite the university's efforts to communicate the application process, students find it challenging to keep track, and have all the dates in mind
+
+4. Many students highlight the pivotal role played by advice and experiences shared by peers, friends, or mentors who had previously participated in an exchange
 
 * Meetings uniandes app
 
-**Hypotheses**
+**Santiago Andres Vela**
+202026767
+
+Problem:
+The University of Los Andes has a large number of students, both undergraduate and graduate. The programs offered by the university are very diverse, making it very difficult for the university to establish relationships among all members of the community. Although it is known that the most commonly used institutional channel for communication is the institutional email, it lacks effectiveness because most of the time it does not contain relevant information for the entire community but only for a specific interested group. On the other hand, it is important to note that the lack of student dynamics and the absence of spaces for the community have led to their misuse nowadays. This is because the educational community lacks the tools to engage in encounters within the university for the use of institutional spaces, leading to students losing interest due to lack of support from their peers.
+
+
+Hypothesis:
+
+**1. Students at the University of Los Andes lack tools to explore and take advantage of the university campus.**<br />
+**2. Attendance at university activities does not meet expectations regarding capacity.**<br />
+**2. University students would like to have tools to interact with more members of the community.**<br />
+**3. The lack of clear communication from the university is due to having multiple transmission channels.**<br />
+
+### Interview
+
+* **Question 1:** Have you ever experienced wanting to try a new sport, perhaps being in your first semester at university, and not finding anyone to do it with?
+  * *The objective of this question is to understand the student's perception of this issue, trying to empathize with moments they may have experienced.*
+
+* **Question 2:** So, to confirm, do you feel that these kinds of situations (where you don't have anyone to do something with) are something that has happened to you often?
+  * *The reason for this question is to ascertain the student's thoughts and to determine if these situations have indeed occurred to them.*
+
+* **Question 3:** Do you believe that a tool should be implemented to prevent this from continuing to happen at the university?
+  * *This question is asked to understand the interviewee's belief, to determine if the problem can be solved or not.*
+
+* **Question 4:** Do you feel that the university lacks tools/spaces for students to get to know each other?
+  * *This question is asked to understand the student's perception of who is responsible for the issue.*
+
+* **Question 5:** Do you think the university needs to promote the use of its spaces more?
+  * *This question is asked to understand the student's perspective on the use of university spaces and their stance on the matter.*
+
+* **Question 6:** Would you like all information regarding university events and activities promoted by students to be centralized in one place?
+  * *Through this question, we indirectly propose a solution and would like to know the student's stance on it.*
+
+### Insights
+
+1. Students would like to have all university information such as events and activities centralized in one place.
+2. Despite the university creating spaces like CBUs for student interaction, this space is insufficient for building better relationships.
+3. The university needs to promote its different spaces more for the benefit of the entire uniandina community.
+4. Students would like to engage in more activities that allow them to meet new people.
+
 
 # Interviews Summary
 
@@ -214,12 +245,17 @@ In the link are two files one named "SummaryAudio" that is the summary and anoth
 
 **2. Interview by Juan Pablo Lora:** https://uniandes-my.sharepoint.com/:f:/g/personal/j_lora_uniandes_edu_co/EsXdR00mo5RJkKgtqD6WZ68B05Y67jRyJSTzTU-deqdsLg?e=B2DIhH 
 
-**2. Interview by Santiago  Vela:** https://uniandes-my.sharepoint.com/:u:/g/personal/s_vela_uniandes_edu_co/EVoZXqaq6gFKnPk0WGNRhPgBmzldtlaljouSPrJGR1nnFQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YVavvU
-
-
 In the link are two files one named "Marketplace Interview Summary" that is the summary and another one called "Marketplace Full Interview" that is the complete interview
 
-**3. Interview by : Juan Camilo Pacheco - Exchange app**
+**3. Interview by Juan Camilo Pacheco - Exchange app:** https://uniandes-my.sharepoint.com/:f:/g/personal/s_rodriguez63_uniandes_edu_co/EiKbTQeKaQdMrRUQk3CZcWcBbYFK-JYJUqE8sXhZptQk4A
+
+In the link are two files one named "entrevistaPachechoSummary" that is the summary and another one called "entrevista_completa_pacheco" that is the complete interview
+
+**4. Interview by Santiago Rodriguez Bernal - Exchange app:** https://uniandes-my.sharepoint.com/:f:/g/personal/s_rodriguez63_uniandes_edu_co/ElEgTjaRZ31HntoK9OgVB3gBJTaqRYDnLzVoGLyCy9ldNQ
+
+In the link are two files one named "Exchange Bliss Interview Short " that is the summary and another one called "Exchange Bliss Full Interview" that is the complete interview
+
+**5. Interview by Santiago  Vela:** https://uniandes-my.sharepoint.com/:u:/g/personal/s_vela_uniandes_edu_co/EVoZXqaq6gFKnPk0WGNRhPgBmzldtlaljouSPrJGR1nnFQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=YVavvU
 
 # Situations For each interview
 
@@ -242,16 +278,16 @@ Marketplace: Juan Pablo Lora
 Exchange : Santiago Rodriguez
 | Situation | What | How | why | who |
 | --------- | --------- | --------- | --------- | --------- |
-| 1 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 2 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 3 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| 4 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 1 | The student realizes they forgot to upload a required document for their Exchange application before the deadline  | They panic, frantically searching through their computer files in a desperate attept to find the missing document Their heart sinks as they realice their mistake and the consequences of missing the deadline  | The student may have been overwhelmed with the application process or simply overlooked the requirement to upload the document. They are likely feeling a mix of regret a frustration at their oversight, wishing they had received a reminder or checklist to ensure they didnt miss any crucial steps  | A stressed out student, feeling the weight of their mistakes  |
+| 2 | the student receives acceptance into an Exchange program but lacks information about the host country and necessary preparations| They appear excited yet overwhelmed scrolling through pages of search results in attempt to gather information about the host country. Their entusiasm is tempered by a sense of uncertainty and apprehension about hwat lies ahead  | The student  may be unfamiliar with the host country and unsure where to start in terms of researching important detauls such as accomodation, transportation, and cultural norms. They are likely feeling a mix of excitement and anxiety as they prepare for this new adventure.  | An adventurous student eager to explore a new country and culture but feeling daunted because of the prospecto f navigating an unfamiliar territory  |
+| 3 | The prospective student has received an Excel sheet containing information about previous students who participated in an academic exchange at the desired university. However, they are facing challenges in reaching out to these past exchange students.  | the prospective student seems to be stressed out because the past students dont answers their mails, or they did the exchange long time ago  | Possible factors could include changes in contact information, lack of responsiveness, or simply overlooking emails. Sometimes the students already graduated so they dont use the mail anymore  | An eager prospective student actively seeks insights from previous exchange participants at the desired university, reflecting a commitment to informed decision-making in the design thinking process. |
+| 4 | Facing a looming deadline, an eager and time-pressed prospective student confronts challenges in obtaining information from university fact sheets, hindering their ability to make informed decisions about the academic exchange program.  | Under the pressure of a looming deadline, the determined student is navigating heightened stress levels due to the time constraints. Compounded by the inefficiency of university web pages, which require navigating through multiple windows, the student faces additional challenges in extracting essential information from the fact sheets. Despite these obstacles, the student is actively exploring alternative methods to streamline the process and efficiently gather the necessary details amidst the time-sensitive situation.  | The urgency in accessing information from university fact sheets arises from the student's likely oversight or uncertainty. It is conceivable that amidst the focus on the current semester, the approaching deadlines for the academic exchange were unintentionally overlooked. Alternatively, the student might have been wavering in their decision to apply for the exchange, leading to delayed actions. The pressing need for timely access to university fact sheets is driven by the realization of these factors, underlining the imperative to swiftly gather essential details despite the initial oversight or indecision.  | A student feeling quite rushed due to the lack of time. Despite the time pressure, this individual is diligently navigating through challenges to gather information about the academic exchange program from university fact sheets.  |
 
 Exchange : Juan Camilo Pacheco
 | Situation | What | How | why | who |
 | --------- | --------- | --------- | --------- | --------- |
 | 1 | The student is navigating through the university's exchange opportunity website | He seems frustrated, clicking on multiple pages without finding relevant information  | The website layout is confusing, with unclear navigation paths | A 22-year-old student in his last semester using his personal computer  |
-| 2 | The student is standing in the crowded internationalization office of the university. He seems overwhelmed and tired, trying to find someone to assist him. | The office is full of students seeking assistance, which is given in certain hours every day, leading to long wait times. | A diverse group of students from various backgrounds, some of them appear impatient  |
+| 2 | The student is standing in the crowded internationalization office of the university. He seems overwhelmed and tired, trying to find someone to assist him. | The office is full of students seeking assistance, which is given in certain hours every day, leading to long wait times. | The only for student to get and answers fast is going to the internationalization office or get a more personalized answer  | A diverse group of students from various backgrounds, some of them appear impatient  |
 | 3 | The student is looking for testimonies from past exchange students.  | He is disappointed and unsure about taking the opportunity. | The university's website lacks a dedicated section for exchange student testimonials, leaving the student feeling frustrated and lost without insights and reassurance from the experiences of their peers. | A hopeful student, eager to learn from the experiences of others and make informed decisions. |
 | 4 | The student recieves a rejection letter from the university for their exchange application to a specific institution due to not meeting the minimum requirements.  | He looks extremely sad with the feeling of not being capable of accomplishing his dreams, along with frstation and disappointment. | The student may have overlooked or misunderstood the minimum requirements for the exchange program due to inconsistencies or difficult access to information from the documents provided by the university, leading to their application being rejected. | A hopeful student, now facing the disappointment of rejection while reading the application results sended to his mail. |
 
@@ -261,15 +297,19 @@ Meetings uniandes: Santiago Vela
 | 1 | Students have a lot of information about university events on many sites  | Students feel that the university is not concise with the information communication channels because the information often arrives late.  | The number of students expected for the activities is lower since the terms and conditions are not adequately communicated  | First semester undergraduate students who do not understand how to use email properly and who constantly receive information from the university  |
 | 2 | The spaces for relationships promoted by the university are not sufficient compared to what they expected.  | Students feel that the university only thinks about creating spaces of interest only for the university without taking into account the students' thoughts.  | Because the spaces that the university generates as elective classes are very few and the spaces that the university offers are at very late hours.  | The vast majority of undergraduate students who still do not know many people  |
 | 3 |The university has many areas and spaces such as a gym, soccer fields, video game area that are not used by students many times due to lack of information.  | Students who sometimes want to participate in activities that require a minimum number of students feel frustrated since not all people decide to go to sports spaces. | The university does not correctly inform the educational community of the activities carried out | the educational community in general since all people can access the services offered by the university |
-| 4 . Students would like to be able to do more activities allowing them to meet new people.   | First semester students are the people most eager to meet other students  |The communication channels promoted by the university are not enough for students because they do not have access to tools other than induction.  |every first semester student that doesn't know anyone   |
+| 4 | Students would like to be able to do more activities allowing them to meet new people.   | First semester students are the people most eager to meet other students  |The communication channels promoted by the university are not enough for students because they do not have access to tools other than induction.  |every first semester student that doesn't know anyone   |
 
 # Journey Maps
+* Exchange Bliss:
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/0c592ef8-16e5-40b7-bf98-94705cd0a202)
+
 
 * Campus Map:
 
 ![CampusMap](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/2fdbbcbc-5008-4dd9-851f-3f0ae183bb9a)
 
-
+**Folder with both PDFs**: https://uniandes-my.sharepoint.com/:f:/g/personal/s_rodriguez63_uniandes_edu_co/EinVevDHMOJGkbjxgxGsFLUBBLCr5zzCQMV84Pv9AFQu3A
 # Brainstorming Process
 
 Taking into account the stages of defining and empathizing, we begin the brainstorming process in the step of ideating guided by creativity and generating many ideas.
@@ -290,3 +330,12 @@ Finally, in the case of the long shot, the solutions that we organized here were
 In this way, we decided that the solution we were going to prototype was going to be the interactive map with customization functionalities for each student's case, providing information apart from the academic, focused on the cultural and with the possibility of viewing the forum.
 
 # Prototype
+**Video Link**
+https://drive.google.com/file/d/1Sx7bVdCfqGicQ9sGo2PBgvXz6TpC9Iv2/view?usp=sharing
+**Description**
+
+We conducted a dramatization to highlight the challenges students face when searching for an academic exchange at the university, based on the insights gained during our brainstorming sessions. Our presentation depicted the difficulties encountered during this process. However, we also proposed a solution that involves a change in the way information is presented. This modification aims to make it easier for students to determine the universities where they meet the requirements for acceptance.
+
+In our dramatization, we emphasized the importance of restructuring information to provide clarity and streamline the decision-making process for students. Additionally, we showcased a forum designed to facilitate communication and collaboration among students. This forum was presented as a key tool in navigating the complexities of the academic exchange process.
+
+The roles in our presentation were as follows: Juan Lora, Juan Camilo Pacheco, and Santiago Rodriguez portrayed the characters, while Santiago Vela handled the recording and editing. Luis Angel took on the responsibilities of scripting and sourcing the images that illustrated the prototype. Together, our team worked cohesively to bring this solution-oriented presentation to life.
