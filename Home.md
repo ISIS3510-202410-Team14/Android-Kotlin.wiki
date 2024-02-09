@@ -1,5 +1,5 @@
-Team 14
-Subgrupo Kotlin:
+Team 15
+Subgroup Kotlin:
 
 * Juan Pablo Lora Hernández  - j.lora@uniandes.edu.co
 * Luis Ángel Angarita Coba - la.angarita@uniandes.edu.co
