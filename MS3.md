@@ -26,3 +26,20 @@ Finally, in the case of the long shot, the ideas of designing a chatbot, the int
 
 
 # Decision Process
+
+
+
+# Empathy Maps
+
+
+
+
+
+
+# Personas Definition
+
+
+
+
+
+# Solution Explained
