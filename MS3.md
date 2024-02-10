@@ -46,6 +46,8 @@ To see them better, they are all found at the following link: https://www.canva.
 
 # Personas Definition
 
+![image](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/69637252/5b761565-a38f-4d72-bd27-9210d1925205)
+
 
 
 
