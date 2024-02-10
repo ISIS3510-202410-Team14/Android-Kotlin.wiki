@@ -41,17 +41,33 @@ To see them better, they are all found at the following link: https://www.canva.
 
 ![Juan Empathy Map](https://github.com/ISIS3510-202410-Team14/Flutter/assets/78224632/38f95b91-7b21-4597-91db-c97905b870c7)
 
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/60239401/75eda8b7-34f5-47b1-98b5-1138ef14c9f0)
+
 ![image](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/69637252/5b59cf7d-2a0f-46f9-9064-19b071105aa3)
 
 ![Tomas Empathy Map](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69692292/979b2049-eb8f-49a4-a019-d66e19d62d6d)
 
 
+<img width="889" alt="Captura de pantalla 2024-02-10 a la(s) 12 04 20 a  m" src="https://github.com/ISIS3510-202410-Team14/Flutter/assets/74679743/aa5db5f7-32a7-48e0-8ea8-361c498bdec7">
+
 # Personas Definition
 
 ![image](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/assets/69637252/5b761565-a38f-4d72-bd27-9210d1925205)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/a5a1d38e-62cb-4b0d-8e23-b277bc04d442)
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/88688136/c51c5b82-19cb-4f86-ab4e-fb6f7727bce1)
 
 
 
 
 
 # Solution Explained
+
+Recognizing the challenges within the existing internationalization university platform, several issues came to light, notably the cumbersome navigation through a laggy interface and the lack of comprehensive information presentation. To address these concerns, the proposed solution takes a multifaceted approach. Firstly, a dedicated application is introduced to streamline the user experience, offering a centralized display of essential details. This directly tackles the issue of information accessibility, providing students with a more efficient and user-friendly means of accessing vital details about potential exchange opportunities.
+
+An identified problem was the difficulty in quickly assessing the suitability of universities based on specific criteria. To remedy this, the map feature is enriched with new filters, enabling students to evaluate potential options based on acceptance likelihood, cost of living, and career relevance. This approach not only simplifies the decision-making process but also addresses the challenge of information overload by presenting pertinent details in a visually intuitive manner.
+
+Recognizing the need for a more interactive and personalized experience, user-friendly tools are incorporated into the platform. These tools empower students to customize their search experience according to individual preferences, providing a solution to the challenge of a one-size-fits-all approach. Moreover, the integration of an experience forum, featuring guides, videos, audio notes, and comments from past exchange students, addresses the lack of qualitative insights and personal experiences in the existing system, creating a solution that enhances the decision-making process by offering real-world perspectives.
+
+In response to the absence of a structured feedback mechanism, a comprehensive feedback system is implemented. This not only provides a channel for students to share their experiences but also creates a collaborative environment that benefits both students and universities. The introduction of chatbot features further addresses the challenge of timely information retrieval, offering a quick and interactive way for students to get answers and recommendations, thereby enhancing the overall user experience.
+
+In conclusion, the proposed solution tackles the identified problems head-on by introducing a dedicated application, enriching the map features, incorporating user-friendly tools, establishing an experience forum, implementing a feedback system, and integrating chatbot features. Each element of the solution is strategically designed to address specific challenges, collectively transforming the internationalization university platform into a more efficient, informative, and user-centric tool for students seeking exchange opportunities.
