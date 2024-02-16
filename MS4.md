@@ -64,6 +64,21 @@ Alternatives: "She has been relying on online articles and videos for cultural i
 
 Solution: "Incorporating a cultural preparation module into the app that offers interactive lessons, quizzes, and real-life scenarios to navigate cultural nuances and language challenges would equip the student with practical skills and confidence to adapt seamlessly to the new environment."
 
+PAS 7:
+
+ Problem: “I need to know the results I have to have on the TOEFL English exam to be able to know which universities to apply to”
+ Alternative: “Visit each available page eventually wasting time and not having a response all the time”
+
+Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
+
+PAS 8:
+
+Problem: “I want to know the start and end date of the exchange call for the universities I want to apply for”
+
+Alternative: “I constantly visit the university's foreign affairs office to get an answer 	about registration dates”
+
+Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
+
 # Context Canvas
 # Business questions
 
@@ -82,6 +97,20 @@ Solution: "Incorporating a cultural preparation module into the app that offers 
 **Type 2 - Direct User Experience Improvement:**
 
 "What are the main reasons for users abandoning the app during the account creation process, and how can we improve user retention by simplifying registration?"
+
+
+**Type 2 - Direct User Experience Improvement:**
+
+"The map of available universities is synchronized according to the availability of exchange offers ?"
+
+This question is type 2 since with this we evaluate the interaction that the user is having with the application and also the performance it has depending on the user's requests.
+
+
+**Type 3 -
+
+"Which sections of the main page are the most used by users?"
+
+This question is type 2 and type 3, firstly because we want to know the interaction that users have with the page and to also know the sections that are least used to think about ways to improve accessibility to these sections, and finally it is type 3 since based on the information obtained about the most used sections we will be able to evaluate adding new functionalities
 
 
 # VD Map
