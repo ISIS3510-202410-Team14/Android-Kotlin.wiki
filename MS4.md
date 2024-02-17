@@ -1,5 +1,14 @@
 # Problem Selected
+The identified problem in the internationalization university platform lies in its suboptimal user experience and insufficient information for students searching for exchange opportunities. Despite featuring an interactive map, the platform's functionality is hampered by lag, and the information it provides is not presented in a user-friendly manner. To gather details about potential universities, students must navigate through numerous tabs, reading extensive fact sheets. This process is time-consuming and can be overwhelming for users. Furthermore, the platform lacks crucial information about the cultural aspects and real-life experiences of other students who have participated in exchange programs. This deficiency in information may hinder students' ability to make well-informed decisions about potential opportunities. Addressing these issues is crucial to enhancing the overall effectiveness and user satisfaction of the internationalization platform.
+
 # Proposed Solution
+
+The proposed solution for enhancing the internationalization university platform takes a comprehensive approach to address identified issues. The introduction of a dedicated application aims to streamline information dissemination, offering a centralized and simplified display of crucial details. The map feature is enriched with new filters, allowing students to assess potential opportunities based on factors like acceptance likelihood, cost of living, and career relevance. The inclusion of user-friendly tools facilitates a customized search experience, empowering students to tailor their preferences. The innovative addition of an experience forum, comprising guides, videos, audio notes, and comments from past exchange students, provides invaluable insights to prospective students. Furthermore, the implementation of a feedback system fosters a collaborative environment, benefiting both students and universities. The interactive map, favorites selection, university comparison, and specific degree requirement fulfillment information collectively contribute to a comprehensive and personalized platform. Additionally, the incorporation of chatbot features ensures swift responses to student queries, providing fast answers and personalized recommendations, further enhancing the overall user experience. This solution not only addresses the laggy and non-intuitive aspects but also enriches the user experience, making the search for exchange opportunities more efficient and informed.
+
+
+
+
+
 # Analytics persona
 
 ![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/3ac69ff3-063e-4163-90c8-905eac800a38)
@@ -48,7 +57,7 @@ Alternatives:
 Solution:
 "A dedicated online community or forum specifically for exchange students could provide a reliable source of information, support and guidance. The platform could offer insights from cultral adaptation to housing options, helping the student feel more prepared and confindent about hos upcoming exange"
 
-PAS 5:
+**PAS 5:**
 
 Problem: "She is trying to find suitable accommodation in the host country during the exchange program is a major concern for the student."
 
@@ -56,7 +65,7 @@ Alternatives: "She has been browsing various accommodation websites and forums, 
 
 Solution: "A feature within the app that aggregates verified accommodation options near the host university, including reviews from previous exchange students, safety ratings, and rental prices, would streamline the housing search process and provide peace of mind."
 
-PAS 6:
+**PAS 6:**
 
 Problem: "The student is anxious about cultural differences and language barriers that she may encounter during her exchange program."
 
@@ -64,20 +73,21 @@ Alternatives: "She has been relying on online articles and videos for cultural i
 
 Solution: "Incorporating a cultural preparation module into the app that offers interactive lessons, quizzes, and real-life scenarios to navigate cultural nuances and language challenges would equip the student with practical skills and confidence to adapt seamlessly to the new environment."
 
-PAS 7:
+**PAS 7:**
 
- Problem: “I need to know the results I have to have on the TOEFL English exam to be able to know which universities to apply to”
- Alternative: “Visit each available page eventually wasting time and not having a response all the time”
+Problem: “I need to know the results I have to have on the TOEFL English exam to be able to know which universities to apply to”
+Alternative: “Visit each available page eventually wasting time and not having a response all the time”
 
 Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
 
-PAS 8:
+**PAS 8:**
 
 Problem: “I want to know the start and end date of the exchange call for the universities I want to apply for”
 
 Alternative: “I constantly visit the university's foreign affairs office to get an answer 	about registration dates”
 
 Solution: “an interface that automatically answers with the requirements need it,based on the country I want to visit”
+
 **PAS 9:**
 
 Problem: "Navigating Visa Requirements is a Daunting Task for Exchange Students"
@@ -107,10 +117,14 @@ Solution: "Introducing a Cultural Exchange Buddy Program within the app, allowin
 
 Problem: "Difficulty in Document Verification for Exchange Program Applications"
 
-Alternatives: "The student faces challenges in verifying and submitting necessary documents for the exchange application, often encountering delays and uncertainties."
+Alternatives: "The student faces challenges in verifying and submitting necessary documents for the exchange application, so he go to the internationalization office or send and email to get his doubts answer. But he face delays or doesnt have time to go to the office in their attention hours."
 
 Solution: "Implementing a Document Verification Assistant within the app that guides students through the document submission process, checks for completeness, and ensures compliance with specific requirements. This feature aims to streamline the document verification process, reducing errors and expediting the application timeline."
 # Context Canvas
+
+![image](https://github.com/ISIS3510-202410-Team14/Flutter/assets/69637252/94a5a3ac-1c73-46a8-a4bc-d70956fa2167)
+
+
 # Business questions
 
 **Type 1 - App's Telemetry:**
@@ -127,12 +141,15 @@ This question directly relates to how users interact with the app on a daily bas
 
 **Type 2 - Direct User Experience Improvement:**
 
-"How can be simplify the process of searching for exanche opportunities in the app, in order to enhance the user experience?"
+"How can we simplify the process of searching for exanche opportunities in the app, in order to enhance the user experience?"
+
+This question directly addresses improving user experience by focusing on simplifying the search process for exchange opportunities within the app.
 
 **Type 2 - Direct User Experience Improvement:**
 
 "What are the main reasons for users abandoning the app during the account creation process, and how can we improve user retention by simplifying registration?"
 
+This question aims to enhance user experience by identifying and addressing pain points in the account creation process to improve user retention.
 
 **Type 2 - Direct User Experience Improvement:**
 
@@ -157,5 +174,11 @@ This question belongs to Type 3 because it focuses on evaluating a specific feat
 "What are the most requested or popular functionalities in the current solutions available in the university exchange market?"
 
 This question belongs to type 3 because it uses external data to evaluate the possibility and/or decision of adding a new functionality to the application according to the popularity of a specific function managed in another solution.
+
+**Type 4 - Benefits from data:**
+
+Question: How can we structure the data gathered on students academic preferences, exchange destinations, and feedback to provide valuable insights to partner universities, facilitating tailored exchange programs and fostering stronger collaborations?
+
+Explanation: This question aligns with Type 4 as it explores how the app's data can be utilized to benefit partner universities. By analyzing students academic preferences and exchange destinations, the app can offer valuable insights to universities, helping them tailor exchange programs to better meet the needs and preferences of incoming students. This not only enhances the educational experience but also strengthens the collaboration between the app and partner institutions, potentially leading to mutually beneficial outcomes. Taking into account this we can offer this information to the partner universities and get a benefit in return
 
 # VD Map
