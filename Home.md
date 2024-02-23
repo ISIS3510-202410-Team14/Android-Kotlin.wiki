@@ -10,5 +10,6 @@ Subgroup Kotlin:
    * [MS2](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS2)
    * [MS3](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS3)
    * [MS4](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS4)
+   * [Sprint 1 - Deliverable](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/Sprint1-Deliverable)
 
 
