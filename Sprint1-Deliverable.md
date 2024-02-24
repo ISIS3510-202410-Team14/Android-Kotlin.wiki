@@ -274,3 +274,5 @@ This questions begins has a Type 2 focus, addressing user needs and experiences,
 
 
 # Ethic Video Link
+
+https://drive.google.com/file/d/1q5GNe5CLtYwPab_V4h3LSJVu_QQHJbeG/view?usp=share_link
