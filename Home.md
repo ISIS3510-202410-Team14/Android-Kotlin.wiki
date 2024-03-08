@@ -14,4 +14,5 @@ Subgroup Kotlin:
 
 2. Sprint 2 
    * [MS6](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS6)
+   * [MS7](https://github.com/ISIS3510-202410-Team14/Android-Kotlin/wiki/MS7)
  
